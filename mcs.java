@@ -1,6 +1,6 @@
 //usr/bin/env jbang "$0" "$@" ; exit $?
 //JAVA 25+
-//DEPS it.mulders:mcs:0.11.4
+//DEPS it.mulders:mcs:0.11.5
 // Generated with JReleaser 1.27.0
 
 public class mcs {
